@@ -1,0 +1,6 @@
+title,genre,description
+Inception,Sci-Fi,A mind bending thriller with dreams inside dreams
+Interstellar,Sci-Fi,Space exploration and time dilation
+Titanic,Romance,A tragic love story on a ship
+Avengers,Action,Superheroes saving the world
+Joker,Drama,Psychological story of a villain
